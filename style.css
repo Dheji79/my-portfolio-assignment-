@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: pink;
+}
+h1{
+    margin: 30px 30PX 0px 20px;
+    text-size-adjust: 40px;
+}
+p{
+    margin: 80px 30px 30px 30px;
+}
+.second{
+    text-align: end;
+
+}
+.first{
+    text-align: end;
+}
+.third{
+    text-align: end;
+}
+.about{
+color: black;
+}
+.top{
+    background-color: white;
+    text-size-adjust: 100px;
+    margin: 30px;
+}
+dt{
+    margin: 10px;
+}
+dd{
+    margin-left: 20px;
+}
+li{
+    margin-left: 20px;
+}
+h2{
+    margin-left: 10px;
+}
+input{
+    margin-left: 30px;
+}
+form{
+    margin: 30px;
+    border-style: ridge;
+    /* border-right: 100px; */
+    box-sizing: border-box;
+    border-color: black;
+    border-width: 2px;
+    padding: 10px 30px 10px 10px;
+}
+.last{
+    border-color: green;
+    background-color: green;
+}
